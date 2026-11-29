@@ -4,8 +4,8 @@
 
 ## ⚡ 新上线速览（30 天内）
 
-### Kinetiq Elysium Bridge（评分 5.8）⚡新上线
-- 类别：Canonical Bridge｜TVL：$35M｜上线：2026-11-10（18天）
+### Kinetiq Elysium Bridge（评分 5.9）⚡新上线
+- 类别：Canonical Bridge｜TVL：$36M｜上线：2026-11-10（19天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -21,14 +21,14 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$85M｜上线：2026-09-30（59天）
+- 类别：Canonical Bridge｜TVL：$85M｜上线：2026-09-30（60天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
 - 推特：https://x.com/popdex_
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$79M｜上线：2026-08-15（105天）
+- 类别：Farm｜TVL：$79M｜上线：2026-08-15（106天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -49,7 +49,7 @@
 - 推特：https://x.com/Kamino
 
 ### Jupiter Lend DEX（评分 6.8）💰有融资 ⚠未审计
-- 类别：Dexs｜TVL：$35M｜上线：2026-07-29（122天）
+- 类别：Dexs｜TVL：$35M｜上线：2026-07-29（123天）
 - 链：Solana
 - 说明：Jupiter Lend DEX, the AMM on Jupiter Lend's shared liquidity layer
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
@@ -63,21 +63,21 @@
 - 推特：https://x.com/sanctumso
 
 ### Starknet BTC Staking（评分 6.3）💰有融资 ⚠未审计
-- 类别：Staking Pool｜TVL：$41M｜上线：2026-04-07（235天）
+- 类别：Staking Pool｜TVL：$41M｜上线：2026-04-07（236天）
 - 链：Starknet
 - 说明：Bitcoin Staking on Starknet.
 - 官网：https://www.starknet.io/staking/bitcoin-staking-user-guide-for-starknet/
 - 推特：https://x.com/Starknet
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$950M｜上线：2025-08-19（466天）
+- 类别：Lending｜TVL：$949M｜上线：2025-08-19（466天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Perpetual Exchange（评分 6.0）💰有融资 ⚠未审计
-- 类别：Derivatives｜TVL：$563M｜上线：2024-01-30（1033天）
+- 类别：Derivatives｜TVL：$564M｜上线：2024-01-30（1034天）
 - 链：Solana
 - 说明：Jupiter Perpetual Exchange is a LP-to-trader perpetual exchange based on oracle prices.
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
