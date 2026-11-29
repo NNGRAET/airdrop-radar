@@ -5,7 +5,7 @@
 ## ⚡ 新上线速览（30 天内）
 
 ### Kinetiq Elysium Bridge（评分 5.9）⚡新上线
-- 类别：Canonical Bridge｜TVL：$36M｜上线：2026-11-10（19天）
+- 类别：Canonical Bridge｜TVL：$37M｜上线：2026-11-10（19天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -70,14 +70,14 @@
 - 推特：https://x.com/Starknet
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$949M｜上线：2025-08-19（466天）
+- 类别：Lending｜TVL：$952M｜上线：2025-08-19（467天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Perpetual Exchange（评分 6.0）💰有融资 ⚠未审计
-- 类别：Derivatives｜TVL：$564M｜上线：2024-01-30（1034天）
+- 类别：Derivatives｜TVL：$565M｜上线：2024-01-30（1034天）
 - 链：Solana
 - 说明：Jupiter Perpetual Exchange is a LP-to-trader perpetual exchange based on oracle prices.
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
