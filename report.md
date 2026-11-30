@@ -1,11 +1,11 @@
 # 🪂 空投雷达日报 2026-11-30
 
-监控池 **383** 个未发币协议｜今日新增 **383** 个｜30天内上线 1 个｜有融资 28 个
+监控池 **384** 个未发币协议｜今日新增 **384** 个｜30天内上线 1 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
-### Kinetiq Elysium Bridge（评分 6.1）⚡新上线
-- 类别：Canonical Bridge｜TVL：$39M｜上线：2026-11-10（20天）
+### Kinetiq Elysium Bridge（评分 6.3）⚡新上线
+- 类别：Canonical Bridge｜TVL：$41M｜上线：2026-11-10（20天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -14,7 +14,7 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.5B｜上线：2026-10-21（39天）
+- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（39天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
@@ -55,8 +55,8 @@
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
-### Sanctum Reserve（评分 6.5）💰有融资
-- 类别：Yield｜TVL：$44M｜上线：2023-08-15（1202天）
+### Sanctum Reserve（评分 6.6）💰有融资
+- 类别：Yield｜TVL：$45M｜上线：2023-08-15（1202天）
 - 链：Solana
 - 说明：The Reserve, also known as Sanctum Reserve Pool, is a pool of idle SOL that accepts staked SOL and g
 - 官网：https://www.sanctum.so
@@ -69,15 +69,15 @@
 - 官网：https://www.starknet.io/staking/bitcoin-staking-user-guide-for-starknet/
 - 推特：https://x.com/Starknet
 
-### Kinetiq Elysium Bridge（评分 6.1）⚡新上线
-- 类别：Canonical Bridge｜TVL：$39M｜上线：2026-11-10（20天）
+### Kinetiq Elysium Bridge（评分 6.3）⚡新上线
+- 类别：Canonical Bridge｜TVL：$41M｜上线：2026-11-10（20天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
 - 推特：https://x.com/Enter_Elysium
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$949M｜上线：2025-08-19（467天）
+- 类别：Lending｜TVL：$962M｜上线：2025-08-19（468天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
