@@ -1,8 +1,15 @@
-# 🪂 空投雷达日报 2026-11-30
+# 🪂 空投雷达日报 2026-12-01
 
-监控池 **384** 个未发币协议｜今日新增 **384** 个｜30天内上线 1 个｜有融资 28 个
+监控池 **379** 个未发币协议｜今日新增 **379** 个｜30天内上线 2 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
+
+### Lista Launchpool Staking（评分 6.7）⚡新上线
+- 类别：Yield｜TVL：$46M｜上线：2026-12-01（0天）
+- 链：Binance
+- 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
+- 官网：https://lista.org
+- 推特：https://x.com/lista_dao
 
 ### Kinetiq Elysium Bridge（评分 6.3）⚡新上线
 - 类别：Canonical Bridge｜TVL：$41M｜上线：2026-11-10（20天）
@@ -14,60 +21,60 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（39天）
+- 类别：Lending｜TVL：$1.5B｜上线：2026-10-21（40天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$86M｜上线：2026-09-30（61天）
+- 类别：Canonical Bridge｜TVL：$85M｜上线：2026-09-30（61天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
 - 推特：https://x.com/popdex_
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$79M｜上线：2026-08-15（107天）
+- 类别：Farm｜TVL：$63M｜上线：2026-08-15（108天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
 - 推特：https://x.com/stellardefihub
 
 ### Kamino Liquidity（评分 7.0）💰有融资
-- 类别：Liquidity Manager｜TVL：$59M｜上线：2022-09-05（1546天）
+- 类别：Liquidity Manager｜TVL：$59M｜上线：2022-09-05（1547天）
 - 链：Solana
 - 说明：Solana's liquidity layer. Built on top of concentrated liquidity protocols, Kamino facilitates autom
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
 ### Kamino Lend（评分 6.9）💰有融资
-- 类别：Lending｜TVL：$1.1B｜上线：2023-11-10（1115天）
+- 类别：Lending｜TVL：$1.1B｜上线：2023-11-10（1116天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Jupiter Lend DEX（评分 6.8）💰有融资 ⚠未审计
-- 类别：Dexs｜TVL：$35M｜上线：2026-07-29（124天）
+- 类别：Dexs｜TVL：$35M｜上线：2026-07-29（125天）
 - 链：Solana
 - 说明：Jupiter Lend DEX, the AMM on Jupiter Lend's shared liquidity layer
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
-### Sanctum Reserve（评分 6.6）💰有融资
-- 类别：Yield｜TVL：$45M｜上线：2023-08-15（1202天）
+### Lista Launchpool Staking（评分 6.7）⚡新上线
+- 类别：Yield｜TVL：$46M｜上线：2026-12-01（0天）
+- 链：Binance
+- 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
+- 官网：https://lista.org
+- 推特：https://x.com/lista_dao
+
+### Sanctum Reserve（评分 6.5）💰有融资
+- 类别：Yield｜TVL：$44M｜上线：2023-08-15（1203天）
 - 链：Solana
 - 说明：The Reserve, also known as Sanctum Reserve Pool, is a pool of idle SOL that accepts staked SOL and g
 - 官网：https://www.sanctum.so
 - 推特：https://x.com/sanctumso
-
-### Starknet BTC Staking（评分 6.3）💰有融资 ⚠未审计
-- 类别：Staking Pool｜TVL：$41M｜上线：2026-04-07（237天）
-- 链：Starknet
-- 说明：Bitcoin Staking on Starknet.
-- 官网：https://www.starknet.io/staking/bitcoin-staking-user-guide-for-starknet/
-- 推特：https://x.com/Starknet
 
 ### Kinetiq Elysium Bridge（评分 6.3）⚡新上线
 - 类别：Canonical Bridge｜TVL：$41M｜上线：2026-11-10（20天）
@@ -76,12 +83,12 @@
 - 官网：https://elysium.kinetiq.xyz
 - 推特：https://x.com/Enter_Elysium
 
-### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$962M｜上线：2025-08-19（468天）
-- 链：Solana
-- 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
-- 官网：https://jup.ag/?ref=f6y1ryr2snn3
-- 推特：https://x.com/JupiterExchange
+### Starknet BTC Staking（评分 6.2）💰有融资 ⚠未审计
+- 类别：Staking Pool｜TVL：$40M｜上线：2026-04-07（237天）
+- 链：Starknet
+- 说明：Bitcoin Staking on Starknet.
+- 官网：https://www.starknet.io/staking/bitcoin-staking-user-guide-for-starknet/
+- 推特：https://x.com/Starknet
 
 ---
 ⚠️ 交互请用小额专用钱包，只从官网/官推进入，不点陌生链接。数据源 DefiLlama，仅供信息参考，不构成投资建议。
