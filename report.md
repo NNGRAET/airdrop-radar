@@ -1,11 +1,11 @@
 # 🪂 空投雷达日报 2026-12-06
 
-监控池 **356** 个未发币协议｜今日新增 **356** 个｜30天内上线 2 个｜有融资 28 个
+监控池 **355** 个未发币协议｜今日新增 **355** 个｜30天内上线 2 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
 ### Kinetiq Elysium Bridge（评分 6.2）⚡新上线
-- 类别：Canonical Bridge｜TVL：$40M｜上线：2026-11-10（25天）
+- 类别：Canonical Bridge｜TVL：$39M｜上线：2026-11-10（26天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -21,14 +21,14 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.7）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.3B｜上线：2026-10-21（45天）
+- 类别：Lending｜TVL：$1.4B｜上线：2026-10-21（45天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$979M｜上线：2023-11-10（1121天）
+- 类别：Lending｜TVL：$977M｜上线：2023-11-10（1121天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -63,28 +63,28 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Kinetiq Elysium Bridge（评分 6.2）⚡新上线
-- 类别：Canonical Bridge｜TVL：$40M｜上线：2026-11-10（25天）
+- 类别：Canonical Bridge｜TVL：$39M｜上线：2026-11-10（26天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
 - 推特：https://x.com/Enter_Elysium
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$863M｜上线：2025-08-19（473天）
+- 类别：Lending｜TVL：$857M｜上线：2025-08-19（473天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$796M｜上线：2024-03-26（985天）
+- 类别：Liquid Staking｜TVL：$780M｜上线：2024-03-26（985天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
 - 推特：https://x.com/sanctumso
 
 ### Jupiter Perpetual Exchange（评分 6.0）💰有融资 ⚠未审计
-- 类别：Derivatives｜TVL：$493M｜上线：2024-01-30（1041天）
+- 类别：Derivatives｜TVL：$484M｜上线：2024-01-30（1041天）
 - 链：Solana
 - 说明：Jupiter Perpetual Exchange is a LP-to-trader perpetual exchange based on oracle prices.
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
