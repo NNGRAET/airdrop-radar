@@ -1,11 +1,11 @@
 # 🪂 空投雷达日报 2026-12-19
 
-监控池 **363** 个未发币协议｜今日新增 **363** 个｜30天内上线 3 个｜有融资 28 个
+监控池 **364** 个未发币协议｜今日新增 **364** 个｜30天内上线 4 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
-### Lista Launchpool Staking（评分 5.7）⚡新上线
-- 类别：Yield｜TVL：$34M｜上线：2026-12-01（17天）
+### Lista Launchpool Staking（评分 5.4）⚡新上线
+- 类别：Yield｜TVL：$30M｜上线：2026-12-01（18天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
@@ -15,6 +15,13 @@
 - 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（1天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
+
+### Native Core Bridge（评分 3.0）⚡新上线 ⚠未审计
+- 类别：Bridge｜TVL：$13M｜上线：2026-12-19（0天）
+- 链：Morph, Ethereum, Binance
+- 说明：Deposit vaults that fund Native Core, one per source chain. Deposits are wrapped into Native Lend po
+- 官网：https://native.org/
+- 推特：https://x.com/native_fi
 
 ### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
 - 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（7天）
@@ -32,14 +39,14 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$856M｜上线：2023-11-10（1134天）
+- 类别：Lending｜TVL：$857M｜上线：2023-11-10（1134天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$181M｜上线：2026-08-15（125天）
+- 类别：Farm｜TVL：$181M｜上线：2026-08-15（126天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -53,7 +60,7 @@
 - 推特：https://x.com/Shift_DeFi
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（79天）
+- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（80天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
@@ -74,21 +81,21 @@
 - 推特：https://x.com/Enter_Elysium
 
 ### Jupiter Lend DEX（评分 6.3）💰有融资 ⚠未审计
-- 类别：Dexs｜TVL：$29M｜上线：2026-07-29（142天）
+- 类别：Dexs｜TVL：$29M｜上线：2026-07-29（143天）
 - 链：Solana
 - 说明：Jupiter Lend DEX, the AMM on Jupiter Lend's shared liquidity layer
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$888M｜上线：2025-08-19（486天）
+- 类别：Lending｜TVL：$897M｜上线：2025-08-19（486天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$714M｜上线：2024-03-26（997天）
+- 类别：Liquid Staking｜TVL：$746M｜上线：2024-03-26（997天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
