@@ -4,15 +4,15 @@
 
 ## ⚡ 新上线速览（30 天内）
 
-### Lista Launchpool Staking（评分 5.4）⚡新上线
-- 类别：Yield｜TVL：$30M｜上线：2026-12-01（18天）
+### Lista Launchpool Staking（评分 5.5）⚡新上线
+- 类别：Yield｜TVL：$31M｜上线：2026-12-01（18天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
 - 推特：https://x.com/lista_dao
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（1天）
+- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（2天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
@@ -39,14 +39,14 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$857M｜上线：2023-11-10（1134天）
+- 类别：Lending｜TVL：$871M｜上线：2023-11-10（1134天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$181M｜上线：2026-08-15（126天）
+- 类别：Farm｜TVL：$182M｜上线：2026-08-15（126天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -73,8 +73,8 @@
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
-### Kinetiq Elysium Bridge（评分 6.7）
-- 类别：Canonical Bridge｜TVL：$46M｜上线：2026-11-10（39天）
+### Kinetiq Elysium Bridge（评分 6.6）
+- 类别：Canonical Bridge｜TVL：$45M｜上线：2026-11-10（39天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -88,14 +88,14 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$899M｜上线：2025-08-19（486天）
+- 类别：Lending｜TVL：$918M｜上线：2025-08-19（487天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$752M｜上线：2024-03-26（998天）
+- 类别：Liquid Staking｜TVL：$778M｜上线：2024-03-26（998天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
