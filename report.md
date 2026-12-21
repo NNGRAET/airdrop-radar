@@ -1,15 +1,21 @@
-# 🪂 空投雷达日报 2026-12-21
+# 🪂 空投雷达日报 2026-12-22
 
-监控池 **364** 个未发币协议｜今日新增 **364** 个｜30天内上线 4 个｜有融资 28 个
+监控池 **363** 个未发币协议｜今日新增 **363** 个｜30天内上线 4 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
-### Lista Launchpool Staking（评分 5.4）⚡新上线
-- 类别：Yield｜TVL：$30M｜上线：2026-12-01（20天）
+### Lista Launchpool Staking（评分 5.2）⚡新上线
+- 类别：Yield｜TVL：$28M｜上线：2026-12-01（20天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
 - 推特：https://x.com/lista_dao
+
+### Allez Labs（评分 3.1）⚡新上线 ⚠未审计
+- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（10天）
+- 链：Solana
+- 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
+- 推特：https://x.com/AllezLabs
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
 - 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（4天）
@@ -17,36 +23,30 @@
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
 ### Native Core Bridge（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Bridge｜TVL：$13M｜上线：2026-12-19（2天）
+- 类别：Bridge｜TVL：$13M｜上线：2026-12-19（3天）
 - 链：Morph, Ethereum, Binance
 - 说明：Deposit vaults that fund Native Core, one per source chain. Deposits are wrapped into Native Lend po
 - 官网：https://native.org/
 - 推特：https://x.com/native_fi
 
-### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（10天）
-- 链：Solana
-- 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
-- 推特：https://x.com/AllezLabs
-
 ## 🏆 综合评分 Top 10
 
-### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.5B｜上线：2026-10-21（60天）
+### Hyperliquid Earn（评分 7.7）💰有融资 ⚠未审计
+- 类别：Lending｜TVL：$1.5B｜上线：2026-10-21（61天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$866M｜上线：2023-11-10（1136天）
+- 类别：Lending｜TVL：$865M｜上线：2023-11-10（1137天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$183M｜上线：2026-08-15（128天）
+- 类别：Farm｜TVL：$184M｜上线：2026-08-15（128天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -67,14 +67,14 @@
 - 推特：https://x.com/popdex_
 
 ### Kamino Liquidity（评分 7.0）💰有融资
-- 类别：Liquidity Manager｜TVL：$52M｜上线：2022-09-05（1567天）
+- 类别：Liquidity Manager｜TVL：$51M｜上线：2022-09-05（1568天）
 - 链：Solana
 - 说明：Solana's liquidity layer. Built on top of concentrated liquidity protocols, Kamino facilitates autom
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
-### Kinetiq Elysium Bridge（评分 6.7）
-- 类别：Canonical Bridge｜TVL：$46M｜上线：2026-11-10（41天）
+### Kinetiq Elysium Bridge（评分 6.6）
+- 类别：Canonical Bridge｜TVL：$45M｜上线：2026-11-10（41天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -88,14 +88,14 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$910M｜上线：2025-08-19（489天）
+- 类别：Lending｜TVL：$894M｜上线：2025-08-19（489天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$763M｜上线：2024-03-26（1000天）
+- 类别：Liquid Staking｜TVL：$745M｜上线：2024-03-26（1000天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
