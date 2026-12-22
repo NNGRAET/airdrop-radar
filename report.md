@@ -1,24 +1,25 @@
 # 🪂 空投雷达日报 2026-12-22
 
-监控池 **363** 个未发币协议｜今日新增 **363** 个｜30天内上线 4 个｜有融资 28 个
+监控池 **362** 个未发币协议｜今日新增 **362** 个｜30天内上线 5 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
-### Lista Launchpool Staking（评分 5.2）⚡新上线
+### Lista Launchpool Staking（评分 5.3）⚡新上线
 - 类别：Yield｜TVL：$28M｜上线：2026-12-01（21天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
 - 推特：https://x.com/lista_dao
 
-### Allez Labs（评分 3.1）⚡新上线 ⚠未审计
-- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（10天）
-- 链：Solana
-- 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
-- 推特：https://x.com/AllezLabs
+### Avant avkBTC（评分 3.8）⚡新上线
+- 类别：Onchain Capital Allocator｜TVL：$10M｜上线：2026-12-22（0天）
+- 链：Ink
+- 说明：avkBTC is Avant's kBTC-backed token on Ink, minted and redeemed 1:1 against Kraken's kBTC. savkBTC i
+- 官网：https://app.avantprotocol.com/?ref=defillama
+- 推特：https://x.com/avantprotocol
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（4天）
+- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（5天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
@@ -29,9 +30,15 @@
 - 官网：https://native.org/
 - 推特：https://x.com/native_fi
 
+### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
+- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（11天）
+- 链：Solana
+- 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
+- 推特：https://x.com/AllezLabs
+
 ## 🏆 综合评分 Top 10
 
-### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
+### Hyperliquid Earn（评分 7.7）💰有融资 ⚠未审计
 - 类别：Lending｜TVL：$1.5B｜上线：2026-10-21（61天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
@@ -39,7 +46,7 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$862M｜上线：2023-11-10（1137天）
+- 类别：Lending｜TVL：$858M｜上线：2023-11-10（1137天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -73,8 +80,8 @@
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
-### Kinetiq Elysium Bridge（评分 6.6）
-- 类别：Canonical Bridge｜TVL：$45M｜上线：2026-11-10（42天）
+### Kinetiq Elysium Bridge（评分 6.5）
+- 类别：Canonical Bridge｜TVL：$44M｜上线：2026-11-10（42天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -88,14 +95,14 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$897M｜上线：2025-08-19（489天）
+- 类别：Lending｜TVL：$871M｜上线：2025-08-19（490天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$747M｜上线：2024-03-26（1001天）
+- 类别：Liquid Staking｜TVL：$740M｜上线：2024-03-26（1001天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
