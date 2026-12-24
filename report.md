@@ -11,24 +11,24 @@
 - 官网：https://lista.org
 - 推特：https://x.com/lista_dao
 
-### Avant avkBTC（评分 3.8）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（1天）
+### Avant avkBTC（评分 3.9）⚡新上线
+- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（2天）
 - 链：Ink
 - 说明：avkBTC is Avant's kBTC-backed token on Ink, minted and redeemed 1:1 against Kraken's kBTC. savkBTC i
 - 官网：https://app.avantprotocol.com/?ref=defillama
 - 推特：https://x.com/avantprotocol
 
-### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（6天）
-- 链：Ethereum
-- 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
-
-### Native Core Bridge（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Bridge｜TVL：$13M｜上线：2026-12-19（5天）
+### Native Core Bridge（评分 3.1）⚡新上线 ⚠未审计
+- 类别：Bridge｜TVL：$14M｜上线：2026-12-19（5天）
 - 链：Morph, Ethereum, Binance
 - 说明：Deposit vaults that fund Native Core, one per source chain. Deposits are wrapped into Native Lend po
 - 官网：https://native.org/
 - 推特：https://x.com/native_fi
+
+### Obex（评分 3.0）⚡新上线 ⚠未审计
+- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（7天）
+- 链：Ethereum
+- 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
 ### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
 - 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（13天）
@@ -39,14 +39,14 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.5B｜上线：2026-10-21（63天）
+- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（64天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$867M｜上线：2023-11-10（1139天）
+- 类别：Lending｜TVL：$871M｜上线：2023-11-10（1139天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -67,7 +67,7 @@
 - 推特：https://x.com/Shift_DeFi
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（85天）
+- 类别：Canonical Bridge｜TVL：$92M｜上线：2026-09-30（85天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
@@ -81,7 +81,7 @@
 - 推特：https://x.com/Kamino
 
 ### Kinetiq Elysium Bridge（评分 6.7）
-- 类别：Canonical Bridge｜TVL：$46M｜上线：2026-11-10（44天）
+- 类别：Canonical Bridge｜TVL：$47M｜上线：2026-11-10（44天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -95,14 +95,14 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$893M｜上线：2025-08-19（491天）
+- 类别：Lending｜TVL：$907M｜上线：2025-08-19（492天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$768M｜上线：2024-03-26（1003天）
+- 类别：Liquid Staking｜TVL：$785M｜上线：2024-03-26（1003天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
