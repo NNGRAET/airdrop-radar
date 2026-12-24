@@ -1,15 +1,22 @@
 # 🪂 空投雷达日报 2026-12-25
 
-监控池 **368** 个未发币协议｜今日新增 **368** 个｜30天内上线 5 个｜有融资 28 个
+监控池 **369** 个未发币协议｜今日新增 **369** 个｜30天内上线 6 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
-### Lista Launchpool Staking（评分 5.4）⚡新上线
-- 类别：Yield｜TVL：$30M｜上线：2026-12-01（23天）
+### Lista Launchpool Staking（评分 5.3）⚡新上线
+- 类别：Yield｜TVL：$29M｜上线：2026-12-01（24天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
 - 推特：https://x.com/lista_dao
+
+### Avalon Sui Lending（评分 4.9）⚡新上线 ⚠未审计
+- 类别：Lending｜TVL：$36M｜上线：2026-12-25（0天）
+- 链：Sui
+- 说明：Avalon's lending product on Sui, where approved borrowers supply FBTC and borrow USDC against it.
+- 官网：https://app-sui.avalonfinance.xyz
+- 推特：https://x.com/avalonfinance_
 
 ### Avant avkBTC（评分 3.9）⚡新上线
 - 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（2天）
@@ -46,14 +53,14 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$869M｜上线：2023-11-10（1140天）
+- 类别：Lending｜TVL：$862M｜上线：2023-11-10（1140天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$197M｜上线：2026-08-15（131天）
+- 类别：Farm｜TVL：$184M｜上线：2026-08-15（132天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -67,7 +74,7 @@
 - 推特：https://x.com/Shift_DeFi
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$92M｜上线：2026-09-30（85天）
+- 类别：Canonical Bridge｜TVL：$92M｜上线：2026-09-30（86天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
@@ -88,25 +95,25 @@
 - 推特：https://x.com/Enter_Elysium
 
 ### Jupiter Lend DEX（评分 6.3）💰有融资 ⚠未审计
-- 类别：Dexs｜TVL：$29M｜上线：2026-07-29（148天）
+- 类别：Dexs｜TVL：$29M｜上线：2026-07-29（149天）
 - 链：Solana
 - 说明：Jupiter Lend DEX, the AMM on Jupiter Lend's shared liquidity layer
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
-### Sanctum Reserve（评分 6.1）💰有融资
-- 类别：Yield｜TVL：$38M｜上线：2023-08-15（1227天）
-- 链：Solana
-- 说明：The Reserve, also known as Sanctum Reserve Pool, is a pool of idle SOL that accepts staked SOL and g
-- 官网：https://www.sanctum.so
-- 推特：https://x.com/sanctumso
-
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$915M｜上线：2025-08-19（492天）
+- 类别：Lending｜TVL：$896M｜上线：2025-08-19（492天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
+
+### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
+- 类别：Liquid Staking｜TVL：$765M｜上线：2024-03-26（1004天）
+- 链：Solana
+- 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
+- 官网：https://www.sanctum.so
+- 推特：https://x.com/sanctumso
 
 ---
 ⚠️ 交互请用小额专用钱包，只从官网/官推进入，不点陌生链接。数据源 DefiLlama，仅供信息参考，不构成投资建议。
