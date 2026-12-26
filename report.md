@@ -5,14 +5,14 @@
 ## ⚡ 新上线速览（30 天内）
 
 ### Lista Launchpool Staking（评分 5.4）⚡新上线
-- 类别：Yield｜TVL：$30M｜上线：2026-12-01（25天）
+- 类别：Yield｜TVL：$30M｜上线：2026-12-01（26天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
 - 推特：https://x.com/lista_dao
 
 ### Avalon Sui Lending（评分 5.0）⚡新上线 ⚠未审计
-- 类别：Lending｜TVL：$37M｜上线：2026-12-25（1天）
+- 类别：Lending｜TVL：$37M｜上线：2026-12-25（2天）
 - 链：Sui
 - 说明：Avalon's lending product on Sui, where approved borrowers supply FBTC and borrow USDC against it.
 - 官网：https://app-sui.avalonfinance.xyz
@@ -26,7 +26,7 @@
 - 推特：https://x.com/avantprotocol
 
 ### Native Core Bridge（评分 3.1）⚡新上线 ⚠未审计
-- 类别：Bridge｜TVL：$14M｜上线：2026-12-19（7天）
+- 类别：Bridge｜TVL：$14M｜上线：2026-12-19（8天）
 - 链：Morph, Ethereum, Binance
 - 说明：Deposit vaults that fund Native Core, one per source chain. Deposits are wrapped into Native Lend po
 - 官网：https://native.org/
@@ -53,14 +53,14 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$862M｜上线：2023-11-10（1142天）
+- 类别：Lending｜TVL：$863M｜上线：2023-11-10（1142天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$184M｜上线：2026-08-15（133天）
+- 类别：Farm｜TVL：$184M｜上线：2026-08-15（134天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -95,21 +95,21 @@
 - 推特：https://x.com/Enter_Elysium
 
 ### Jupiter Lend DEX（评分 6.3）💰有融资 ⚠未审计
-- 类别：Dexs｜TVL：$29M｜上线：2026-07-29（150天）
+- 类别：Dexs｜TVL：$29M｜上线：2026-07-29（151天）
 - 链：Solana
 - 说明：Jupiter Lend DEX, the AMM on Jupiter Lend's shared liquidity layer
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$913M｜上线：2025-08-19（494天）
+- 类别：Lending｜TVL：$914M｜上线：2025-08-19（494天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$766M｜上线：2024-03-26（1005天）
+- 类别：Liquid Staking｜TVL：$769M｜上线：2024-03-26（1005天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
