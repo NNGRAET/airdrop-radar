@@ -1,4 +1,4 @@
-# 🪂 空投雷达日报 2026-12-26
+# 🪂 空投雷达日报 2026-12-27
 
 监控池 **369** 个未发币协议｜今日新增 **369** 个｜30天内上线 6 个｜有融资 28 个
 
@@ -46,14 +46,14 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（65天）
+- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（66天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$861M｜上线：2023-11-10（1141天）
+- 类别：Lending｜TVL：$862M｜上线：2023-11-10（1142天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -81,14 +81,14 @@
 - 推特：https://x.com/popdex_
 
 ### Kamino Liquidity（评分 7.0）💰有融资
-- 类别：Liquidity Manager｜TVL：$53M｜上线：2022-09-05（1572天）
+- 类别：Liquidity Manager｜TVL：$53M｜上线：2022-09-05（1573天）
 - 链：Solana
 - 说明：Solana's liquidity layer. Built on top of concentrated liquidity protocols, Kamino facilitates autom
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
-### Kinetiq Elysium Bridge（评分 6.6）
-- 类别：Canonical Bridge｜TVL：$45M｜上线：2026-11-10（46天）
+### Kinetiq Elysium Bridge（评分 6.7）
+- 类别：Canonical Bridge｜TVL：$46M｜上线：2026-11-10（46天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -102,14 +102,14 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$911M｜上线：2025-08-19（494天）
+- 类别：Lending｜TVL：$913M｜上线：2025-08-19（494天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
-- 类别：Liquid Staking｜TVL：$763M｜上线：2024-03-26（1005天）
+- 类别：Liquid Staking｜TVL：$766M｜上线：2024-03-26（1005天）
 - 链：Solana
 - 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
 - 官网：https://www.sanctum.so
