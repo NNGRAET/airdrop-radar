@@ -12,7 +12,7 @@
 - 推特：https://x.com/lista_dao
 
 ### Avalon Sui Lending（评分 5.0）⚡新上线 ⚠未审计
-- 类别：Lending｜TVL：$38M｜上线：2026-12-25（1天）
+- 类别：Lending｜TVL：$37M｜上线：2026-12-25（1天）
 - 链：Sui
 - 说明：Avalon's lending product on Sui, where approved borrowers supply FBTC and borrow USDC against it.
 - 官网：https://app-sui.avalonfinance.xyz
@@ -33,7 +33,7 @@
 - 推特：https://x.com/native_fi
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（8天）
+- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（9天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
@@ -87,8 +87,8 @@
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
-### Kinetiq Elysium Bridge（评分 6.7）
-- 类别：Canonical Bridge｜TVL：$47M｜上线：2026-11-10（46天）
+### Kinetiq Elysium Bridge（评分 6.6）
+- 类别：Canonical Bridge｜TVL：$45M｜上线：2026-11-10（46天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -101,19 +101,19 @@
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
 
-### Sanctum Reserve（评分 6.1）💰有融资
-- 类别：Yield｜TVL：$38M｜上线：2023-08-15（1228天）
-- 链：Solana
-- 说明：The Reserve, also known as Sanctum Reserve Pool, is a pool of idle SOL that accepts staked SOL and g
-- 官网：https://www.sanctum.so
-- 推特：https://x.com/sanctumso
-
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$922M｜上线：2025-08-19（493天）
+- 类别：Lending｜TVL：$911M｜上线：2025-08-19（494天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
 - 推特：https://x.com/JupiterExchange
+
+### Sanctum Validator LSTs（评分 6.0）💰有融资 ⚠未审计
+- 类别：Liquid Staking｜TVL：$763M｜上线：2024-03-26（1005天）
+- 链：Solana
+- 说明：A Sanctum validator LST is a type of LST for which stake pools were deployed with the SanctumSPL Pro
+- 官网：https://www.sanctum.so
+- 推特：https://x.com/sanctumso
 
 ---
 ⚠️ 交互请用小额专用钱包，只从官网/官推进入，不点陌生链接。数据源 DefiLlama，仅供信息参考，不构成投资建议。
