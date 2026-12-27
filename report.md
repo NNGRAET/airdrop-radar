@@ -9,8 +9,8 @@
 - 链：Ethereum, Plasma
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
-### Lista Launchpool Staking（评分 5.4）⚡新上线
-- 类别：Yield｜TVL：$30M｜上线：2026-12-01（26天）
+### Lista Launchpool Staking（评分 5.2）⚡新上线
+- 类别：Yield｜TVL：$27M｜上线：2026-12-01（26天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
 - 官网：https://lista.org
@@ -51,14 +51,14 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（66天）
+- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（67天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$860M｜上线：2023-11-10（1142天）
+- 类别：Lending｜TVL：$864M｜上线：2023-11-10（1143天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -112,7 +112,7 @@
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$908M｜上线：2025-08-19（495天）
+- 类别：Lending｜TVL：$914M｜上线：2025-08-19（495天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
