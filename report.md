@@ -24,7 +24,7 @@
 - 推特：https://x.com/avalonfinance_
 
 ### Avant avkBTC（评分 3.9）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（4天）
+- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（5天）
 - 链：Ink
 - 说明：avkBTC is Avant's kBTC-backed token on Ink, minted and redeemed 1:1 against Kraken's kBTC. savkBTC i
 - 官网：https://app.avantprotocol.com/?ref=defillama
@@ -38,12 +38,12 @@
 - 推特：https://x.com/native_fi
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（9天）
+- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（10天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
 ### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（15天）
+- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（16天）
 - 链：Solana
 - 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
 - 推特：https://x.com/AllezLabs
@@ -58,14 +58,14 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$862M｜上线：2023-11-10（1142天）
+- 类别：Lending｜TVL：$860M｜上线：2023-11-10（1142天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
 - 推特：https://x.com/Kamino
 
 ### Stellar DeFi Hub（评分 7.0）
-- 类别：Farm｜TVL：$184M｜上线：2026-08-15（134天）
+- 类别：Farm｜TVL：$185M｜上线：2026-08-15（134天）
 - 链：Stellar
 - 说明：Stellar DeFi Hub is a platform that allows users to deposit Stellar-based assets into secure vaults 
 - 官网：https://stellardefihub.com/
@@ -112,7 +112,7 @@
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$907M｜上线：2025-08-19（494天）
+- 类别：Lending｜TVL：$908M｜上线：2025-08-19（495天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
