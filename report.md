@@ -1,15 +1,15 @@
 # 🪂 空投雷达日报 2026-12-29
 
-监控池 **368** 个未发币协议｜今日新增 **368** 个｜30天内上线 7 个｜有融资 28 个
+监控池 **366** 个未发币协议｜今日新增 **366** 个｜30天内上线 7 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
 ### USDD Smart Allocator（评分 6.0）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$987M｜上线：2026-12-27（2天）
+- 类别：Onchain Capital Allocator｜TVL：$986M｜上线：2026-12-27（2天）
 - 链：Ethereum, Plasma
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
-### Lista Launchpool Staking（评分 5.1）⚡新上线
+### Lista Launchpool Staking（评分 5.2）⚡新上线
 - 类别：Yield｜TVL：$27M｜上线：2026-12-01（28天）
 - 链：Binance
 - 说明：slisBNB staked through Lista DAO for Binance Launchpool eligibility.
@@ -24,7 +24,7 @@
 - 推特：https://x.com/avalonfinance_
 
 ### Avant avkBTC（评分 3.9）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（6天）
+- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（7天）
 - 链：Ink
 - 说明：avkBTC is Avant's kBTC-backed token on Ink, minted and redeemed 1:1 against Kraken's kBTC. savkBTC i
 - 官网：https://app.avantprotocol.com/?ref=defillama
@@ -38,7 +38,7 @@
 - 推特：https://x.com/native_fi
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（11天）
+- 类别：Onchain Capital Allocator｜TVL：$229M｜上线：2026-12-17（12天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
@@ -58,7 +58,7 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$859M｜上线：2023-11-10（1144天）
+- 类别：Lending｜TVL：$861M｜上线：2023-11-10（1144天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -86,7 +86,7 @@
 - 推特：https://x.com/popdex_
 
 ### Kamino Liquidity（评分 7.0）💰有融资
-- 类别：Liquidity Manager｜TVL：$52M｜上线：2022-09-05（1575天）
+- 类别：Liquidity Manager｜TVL：$53M｜上线：2022-09-05（1575天）
 - 链：Solana
 - 说明：Solana's liquidity layer. Built on top of concentrated liquidity protocols, Kamino facilitates autom
 - 官网：https://kamino.com/liquidity
@@ -107,12 +107,12 @@
 - 推特：https://x.com/JupiterExchange
 
 ### USDD Smart Allocator（评分 6.0）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$987M｜上线：2026-12-27（2天）
+- 类别：Onchain Capital Allocator｜TVL：$986M｜上线：2026-12-27（2天）
 - 链：Ethereum, Plasma
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$917M｜上线：2025-08-19（496天）
+- 类别：Lending｜TVL：$920M｜上线：2025-08-19（497天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
