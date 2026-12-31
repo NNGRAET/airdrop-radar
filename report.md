@@ -1,15 +1,15 @@
 # 🪂 空投雷达日报 2026-12-31
 
-监控池 **370** 个未发币协议｜今日新增 **370** 个｜30天内上线 6 个｜有融资 28 个
+监控池 **371** 个未发币协议｜今日新增 **371** 个｜30天内上线 6 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
 ### USDD Smart Allocator（评分 6.0）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$987M｜上线：2026-12-27（3天）
+- 类别：Onchain Capital Allocator｜TVL：$987M｜上线：2026-12-27（4天）
 - 链：Ethereum, Plasma
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
-### Avalon Sui Lending（评分 4.9）⚡新上线 ⚠未审计
+### Avalon Sui Lending（评分 5.0）⚡新上线 ⚠未审计
 - 类别：Lending｜TVL：$37M｜上线：2026-12-25（6天）
 - 链：Sui
 - 说明：Avalon's lending product on Sui, where approved borrowers supply FBTC and borrow USDC against it.
@@ -36,7 +36,7 @@
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
 ### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（19天）
+- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（20天）
 - 链：Solana
 - 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
 - 推特：https://x.com/AllezLabs
@@ -51,7 +51,7 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$848M｜上线：2023-11-10（1146天）
+- 类别：Lending｜TVL：$853M｜上线：2023-11-10（1146天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -65,14 +65,14 @@
 - 推特：https://x.com/stellardefihub
 
 ### Shift DeFi（评分 7.0）
-- 类别：Yield｜TVL：$100M｜上线：2026-10-01（90天）
+- 类别：Yield｜TVL：$100M｜上线：2026-10-01（91天）
 - 链：Ethereum, Base
 - 说明：A non-custodial DeFi platform bringing an institutional approach to portfolio construction, risk man
 - 官网：https://shiftdefi.com/
 - 推特：https://x.com/Shift_DeFi
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（91天）
+- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（92天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
@@ -86,7 +86,7 @@
 - 推特：https://x.com/Kamino
 
 ### Kinetiq Elysium Bridge（评分 6.7）
-- 类别：Canonical Bridge｜TVL：$46M｜上线：2026-11-10（50天）
+- 类别：Canonical Bridge｜TVL：$47M｜上线：2026-11-10（51天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -100,12 +100,12 @@
 - 推特：https://x.com/JupiterExchange
 
 ### USDD Smart Allocator（评分 6.0）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$987M｜上线：2026-12-27（3天）
+- 类别：Onchain Capital Allocator｜TVL：$987M｜上线：2026-12-27（4天）
 - 链：Ethereum, Plasma
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$927M｜上线：2025-08-19（498天）
+- 类别：Lending｜TVL：$931M｜上线：2025-08-19（498天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
