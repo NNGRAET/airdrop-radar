@@ -1,6 +1,6 @@
-# 🪂 空投雷达日报 2026-12-31
+# 🪂 空投雷达日报 2027-01-01
 
-监控池 **374** 个未发币协议｜今日新增 **374** 个｜30天内上线 6 个｜有融资 28 个
+监控池 **372** 个未发币协议｜今日新增 **372** 个｜30天内上线 6 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
@@ -44,14 +44,14 @@
 ## 🏆 综合评分 Top 10
 
 ### Hyperliquid Earn（评分 7.6）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（70天）
+- 类别：Lending｜TVL：$1.6B｜上线：2026-10-21（71天）
 - 链：Hyperliquid L1
 - 说明：HyperCore-native collateralized lending, supporting manual borrowing and portfolio-margin accounts
 - 官网：https://app.hyperliquid.xyz/earn
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$860M｜上线：2023-11-10（1146天）
+- 类别：Lending｜TVL：$866M｜上线：2023-11-10（1147天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -72,14 +72,14 @@
 - 推特：https://x.com/Shift_DeFi
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（92天）
+- 类别：Canonical Bridge｜TVL：$90M｜上线：2026-09-30（92天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
 - 推特：https://x.com/popdex_
 
 ### Kamino Liquidity（评分 7.0）💰有融资
-- 类别：Liquidity Manager｜TVL：$53M｜上线：2022-09-05（1577天）
+- 类别：Liquidity Manager｜TVL：$53M｜上线：2022-09-05（1578天）
 - 链：Solana
 - 说明：Solana's liquidity layer. Built on top of concentrated liquidity protocols, Kamino facilitates autom
 - 官网：https://kamino.com/liquidity
@@ -100,7 +100,7 @@
 - 推特：https://x.com/JupiterExchange
 
 ### Sanctum Reserve（评分 6.1）💰有融资
-- 类别：Yield｜TVL：$38M｜上线：2023-08-15（1233天）
+- 类别：Yield｜TVL：$39M｜上线：2023-08-15（1234天）
 - 链：Solana
 - 说明：The Reserve, also known as Sanctum Reserve Pool, is a pool of idle SOL that accepts staked SOL and g
 - 官网：https://www.sanctum.so
