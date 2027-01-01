@@ -1,6 +1,6 @@
 # 🪂 空投雷达日报 2027-01-01
 
-监控池 **370** 个未发币协议｜今日新增 **370** 个｜30天内上线 6 个｜有融资 28 个
+监控池 **369** 个未发币协议｜今日新增 **369** 个｜30天内上线 6 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
@@ -17,7 +17,7 @@
 - 推特：https://x.com/avalonfinance_
 
 ### Avant avkBTC（评分 3.9）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（9天）
+- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（10天）
 - 链：Ink
 - 说明：avkBTC is Avant's kBTC-backed token on Ink, minted and redeemed 1:1 against Kraken's kBTC. savkBTC i
 - 官网：https://app.avantprotocol.com/?ref=defillama
@@ -31,12 +31,12 @@
 - 推特：https://x.com/native_fi
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$230M｜上线：2026-12-17（14天）
+- 类别：Onchain Capital Allocator｜TVL：$230M｜上线：2026-12-17（15天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
 ### Allez Labs（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（20天）
+- 类别：Risk Curators｜TVL：$13M｜上线：2026-12-11（21天）
 - 链：Solana
 - 说明：Allez Labs is a DeFi risk firm. It curates lending vaults on Kamino and Exponent and sets risk param
 - 推特：https://x.com/AllezLabs
@@ -51,7 +51,7 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$853M｜上线：2023-11-10（1147天）
+- 类别：Lending｜TVL：$856M｜上线：2023-11-10（1147天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -65,7 +65,7 @@
 - 推特：https://x.com/stellardefihub
 
 ### Shift DeFi（评分 7.0）
-- 类别：Yield｜TVL：$100M｜上线：2026-10-01（91天）
+- 类别：Yield｜TVL：$100M｜上线：2026-10-01（92天）
 - 链：Ethereum, Base
 - 说明：A non-custodial DeFi platform bringing an institutional approach to portfolio construction, risk man
 - 官网：https://shiftdefi.com/
@@ -86,7 +86,7 @@
 - 推特：https://x.com/Kamino
 
 ### Kinetiq Elysium Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$50M｜上线：2026-11-10（51天）
+- 类别：Canonical Bridge｜TVL：$50M｜上线：2026-11-10（52天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
 - 官网：https://elysium.kinetiq.xyz
@@ -105,7 +105,7 @@
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$922M｜上线：2025-08-19（499天）
+- 类别：Lending｜TVL：$924M｜上线：2025-08-19（499天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
