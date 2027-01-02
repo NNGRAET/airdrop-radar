@@ -1,6 +1,6 @@
 # 🪂 空投雷达日报 2027-01-02
 
-监控池 **370** 个未发币协议｜今日新增 **370** 个｜30天内上线 6 个｜有融资 28 个
+监控池 **369** 个未发币协议｜今日新增 **369** 个｜30天内上线 6 个｜有融资 28 个
 
 ## ⚡ 新上线速览（30 天内）
 
@@ -10,14 +10,14 @@
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Avalon Sui Lending（评分 4.8）⚡新上线 ⚠未审计
-- 类别：Lending｜TVL：$36M｜上线：2026-12-25（8天）
+- 类别：Lending｜TVL：$35M｜上线：2026-12-25（8天）
 - 链：Sui
 - 说明：Avalon's lending product on Sui, where approved borrowers supply FBTC and borrow USDC against it.
 - 官网：https://app-sui.avalonfinance.xyz
 - 推特：https://x.com/avalonfinance_
 
 ### Avant avkBTC（评分 3.9）⚡新上线
-- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（10天）
+- 类别：Onchain Capital Allocator｜TVL：$11M｜上线：2026-12-22（11天）
 - 链：Ink
 - 说明：avkBTC is Avant's kBTC-backed token on Ink, minted and redeemed 1:1 against Kraken's kBTC. savkBTC i
 - 官网：https://app.avantprotocol.com/?ref=defillama
@@ -31,7 +31,7 @@
 - 推特：https://x.com/native_fi
 
 ### Obex（评分 3.0）⚡新上线 ⚠未审计
-- 类别：Onchain Capital Allocator｜TVL：$230M｜上线：2026-12-17（15天）
+- 类别：Onchain Capital Allocator｜TVL：$230M｜上线：2026-12-17（16天）
 - 链：Ethereum
 - 说明：Obex has a $2.5B mandate to incubate institutional grade stablecoin projects that bring innovative a
 
@@ -51,7 +51,7 @@
 - 推特：https://x.com/HyperliquidX
 
 ### Kamino Lend（评分 7.0）💰有融资
-- 类别：Lending｜TVL：$847M｜上线：2023-11-10（1148天）
+- 类别：Lending｜TVL：$844M｜上线：2023-11-10（1148天）
 - 链：Solana
 - 说明：Kamino Lend (K-Lend) is a novel peer-to-pool borrowing primitive designed as foundational infrastruc
 - 官网：https://kamino.com/
@@ -72,7 +72,7 @@
 - 推特：https://x.com/Shift_DeFi
 
 ### Popdex Bridge（评分 7.0）
-- 类别：Canonical Bridge｜TVL：$90M｜上线：2026-09-30（94天）
+- 类别：Canonical Bridge｜TVL：$91M｜上线：2026-09-30（94天）
 - 链：Arbitrum, Morph
 - 说明：The bridge connects Morph Tachyon (the hub) to external EVM custody chains.
 - 官网：https://popdex.xyz/
@@ -85,7 +85,7 @@
 - 官网：https://kamino.com/liquidity
 - 推特：https://x.com/Kamino
 
-### Kinetiq Elysium Bridge（评分 6.9）
+### Kinetiq Elysium Bridge（评分 6.8）
 - 类别：Canonical Bridge｜TVL：$48M｜上线：2026-11-10（53天）
 - 链：Hyperliquid L1
 - 说明：Canonical bridge between HyperEVM and Elysium, Kinetiq's Arbitrum Orbit L3.
@@ -105,7 +105,7 @@
 - 说明：USDD Smart Allocator invests part of the USDD stablecoin's reserve in lending and savings protocols 
 
 ### Jupiter Lend（评分 6.0）💰有融资 ⚠未审计
-- 类别：Lending｜TVL：$907M｜上线：2025-08-19（500天）
+- 类别：Lending｜TVL：$905M｜上线：2025-08-19（501天）
 - 链：Solana
 - 说明：Jupiter Lend is Jupiter's DeFi platform for lending and borrowing crypto
 - 官网：https://jup.ag/?ref=f6y1ryr2snn3
